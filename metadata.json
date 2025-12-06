@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Vox",
+  "description": "A high-fidelity text-to-speech application powered by Google Gemini 2.5 Flash TTS. Generate lifelike speech with multiple voice options and download capabilities.",
+  "requestFramePermissions": []
+}
